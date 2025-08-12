@@ -11,7 +11,7 @@ With many hidden nodes, the model's decision becomes more complicated and might 
 
 2. Can you explain the pattern of the accuracy when the hidden nodes increase? 
 
-
 When there are very few hidden nodes, accuracy is low because the model is too simple and cannot learn well.
 When there are a moderate number of hidden nodes, accuracy gets better because the model can learn the important patterns
 When there are too many hidden node, accuracy might not better or might even get worse because the model starts to memorize noise.
+
