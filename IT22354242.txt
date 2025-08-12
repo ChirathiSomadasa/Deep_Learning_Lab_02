@@ -1,0 +1,17 @@
+2) Upload the NN_sample.ipynb to Jupyter notebook (or google colab) and see if you can
+understand the code. Add the following text cell and the code cell to the notebook and run it
+again.
+
+1. What happens when the number of hidden nodes increase?
+
+When I add more hidden nodes, the model can learn better and understand more complicated patterns in the data. This usually makes the accuracy better.
+But after some point, adding more hidden nodes doesn't help much. The accuracy might stay the same or change a little because the model starts to memorize noise instead of learning useful patterns.
+If there are very few hidden nodes, the model is too simple and cannot learn well.
+With many hidden nodes, the model's decision becomes more complicated and might fit random noise instead of real pattern.
+
+2. Can you explain the pattern of the accuracy when the hidden nodes increase? 
+
+
+When there are very few hidden nodes, accuracy is low because the model is too simple and cannot learn well.
+When there are a moderate number of hidden nodes, accuracy gets better because the model can learn the important patterns
+When there are too many hidden node, accuracy might not better or might even get worse because the model starts to memorize noise.
